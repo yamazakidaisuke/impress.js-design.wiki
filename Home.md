@@ -1,17 +1,15 @@
-# impress.js-design
+# impressJs_Build
 
 # Make Image:
-![image](http://php5.xoop.jp/impress/images/impressimg.png)
+![image](http://www.venezia-works.com/impress/impressjs_design_pdf.png)
 
 ## Language
 ### lang:english
-http://php5.xoop.jp/impress/index_en.html
-### lang:Japan
-http://php5.xoop.jp/impress/index.html
+http://www.venezia-works.com/impress/index_en.html
 
-## Chrome Web Store
-### impress.js design
-https://chrome.google.com/webstore/detail/ecnnedipndfpjnpjekcfmkcaofecbfhc?utm_source=chrome-ntp-icon
+### lang:Japan
+http://www.venezia-works.com/impress/index.html
+
 
 
 ====================================================
